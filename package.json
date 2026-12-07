@@ -1,6 +1,6 @@
 {
   "name": "@forumone/twig-drupal-filters",
-  "version": "4.0.2",
+  "version": "4.0.6",
   "description": "Drupal's Twig filters, implemented for Twig.js",
   "main": "index.js",
   "files": [
